@@ -1,0 +1,5 @@
+{
+  "name": "아파트 민원 관리 시스템",
+  "description": "입주민의 민원을 접수하고 관리사무소에서 효율적으로 대응할 수 있는 통합 관리 시스템입니다.",
+  "requestFramePermissions": []
+}
